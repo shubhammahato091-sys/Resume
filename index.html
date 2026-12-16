@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shubham Kumar Mahato | AI & Data Science Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- FontAwesome Icons & Google Fonts -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Space+Grotesk:wght@500;700&display=swap" rel="stylesheet">
+    <!-- Three.js Library -->
+    <script src="https://unpkg.com/three@0.128.0/build/three.min.js"></script>
+</head>
+<body>
+
+    <!-- 3D Canvas Background -->
+    <canvas id="webgl-canvas"></canvas>
+
+    <!-- Navigation Header -->
+    <header>
+        <nav class="navbar">
+            <a href="#hero" class="logo">SKM<span>.ai</span></a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#experience">Experience</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero">
+        <div class="hero-content float-3d">
+            <div class="badge">AI & Data Science Enthusiast</div>
+            <h1>Shubham Kumar Mahato</h1>
+            <p class="subtitle">Developing machine learning models & extracting meaningful insights from complex data ecosystems.</p>
+            <div class="hero-actions">
+                <a href="#projects" class="btn primary-btn">Explore Projects <i class="fas fa-arrow-right"></i></a>
+                <a href="#contact" class="btn secondary-btn">Get In Touch</a>
+            </div>
+            <div class="contact-quick">
+                <span><i class="fas fa-map-marker-alt"></i> Adityapur, Jharkhand, India</span>
+                <span><i class="fas fa-phone"></i> +91 7667179244</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <div class="glass-card float-3d">
+            <h2 class="section-title">About Me</h2>
+            <div class="about-grid">
+                <div class="profile-frame">
+                    <img src="profile.jpg" alt="Shubham Kumar Mahato" class="profile-img">
+                </div>
+                <div class="about-text">
+                    <p>I am a motivated and detail-oriented BCA student with a strong foundation in Artificial Intelligence and Data Science. Equipped with analytical problem-solving skills, I focus on constructing machine learning pipelines, handling structured data, and building clean software applications.</p>
+                    
+                    <div class="skills-block">
+                        <h3>Core Technical & Soft Skills</h3>
+                        <div class="tags">
+                            <span class="tag">Python</span>
+                            <span class="tag">Machine Learning</span>
+                            <span class="tag">Scikit-Learn</span>
+                            <span class="tag">Pandas / NumPy</span>
+                            <span class="tag">Flask</span>
+                            <span class="tag">SQL / SQLite</span>
+                            <span class="tag">C / C++</span>
+                            <span class="tag">Tkinter</span>
+                            <span class="tag">Industry 4.0 & IoT</span>
+                            <span class="tag">Problem Solving</span>
+                            <span class="tag">Leadership</span>
+                        </div>
+                    </div>
+
+                    <div class="hobbies-block">
+                        <h3>Hobbies & Interests</h3>
+                        <div class="hobbies-list">
+                            <span><i class="fas fa-user-ninja"></i> Taekwondo</span>
+                            <span><i class="fas fa-plane"></i> Traveling</span>
+                            <span><i class="fas fa-futbol"></i> Football</span>
+                            <span><i class="fas fa-camera"></i> Photography</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Certifications Section -->
+    <section id="experience" class="section">
+        <h2 class="section-title">Internships & Certifications</h2>
+        <div class="cards-grid">
+            
+            <div class="glass-card float-3d">
+                <div class="card-header">
+                    <span class="period">June 2025 – August 2025</span>
+                    <h3>Artificial Intelligence Intern</h3>
+                    <p class="company">Agratás Edutech</p>
+                </div>
+                <ul class="bullet-list">
+                    <li>Applied foundational machine learning & AI concepts including data preprocessing and feature scaling.</li>
+                    <li>Built end-to-end Python applications using NumPy, Pandas, and Scikit-Learn.</li>
+                    <li>Developed a Recommendation System and executed supervised learning algorithms (Linear Regression, Classification).</li>
+                    <li>Strengthened knowledge of real-world data handling, cross-validation, and model metrics.</li>
+                </ul>
+            </div>
+
+            <div class="glass-card float-3d">
+                <div class="card-header">
+                    <span class="period">April 2026 – May 2026</span>
+                    <h3>Machine Learning Certification</h3>
+                    <p class="company">Tata Steel (Collab. DCM Shriram)</p>
+                </div>
+                <ul class="bullet-list">
+                    <li>Gained in-depth knowledge of core machine learning algorithmic frameworks.</li>
+                    <li>Learned principles of data-driven decision making and model deployment strategies.</li>
+                </ul>
+            </div>
+
+            <div class="glass-card float-3d">
+                <div class="card-header">
+                    <span class="period">April 2026 – May 2026</span>
+                    <h3>Industry 4.0 Certification</h3>
+                    <p class="company">Tata Steel (Collab. DCM Shriram)</p>
+                </div>
+                <ul class="bullet-list">
+                    <li>Studied smart manufacturing architectures, automation, and industrial IoT (IIoT).</li>
+                    <li>Focused on data exchange frameworks within modern digital industrial facilities.</li>
+                </ul>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2 class="section-title">Featured Projects</h2>
+        <div class="cards-grid">
+            
+            <div class="glass-card float-3d project-card">
+                <div class="project-icon"><i class="fas fa-train"></i></div>
+                <h3>Railway Passenger Grievance Portal</h3>
+                <p class="tech-stack">Python | Flask | SQLAlchemy | SQLite</p>
+                <p>Designed a web portal enabling passengers to register grievances seamlessly. Built a secure, filterable admin dashboard to track, update, and resolve customer issues effectively.</p>
+            </div>
+
+            <div class="glass-card float-3d project-card">
+                <div class="project-icon"><i class="fas fa-car-side"></i></div>
+                <h3>Traffic Challan Generation System</h3>
+                <p class="tech-stack">Python | Pandas | Tkinter</p>
+                <p>Developed a desktop GUI system that verifies vehicle information, computes statutory fines based on specific traffic violations, and logs audit histories to structured CSV files.</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <h2 class="section-title">Education</h2>
+        <div class="timeline">
+            
+            <div class="glass-card float-3d timeline-item">
+                <span class="degree-year">2024 – 2027</span>
+                <h3>Bachelor of Computer Application (BCA)</h3>
+                <p class="institution">Arka Jain University</p>
+                <p>Focused on Data Structures, AI, Machine Learning, Database Systems, and Object-Oriented Programming.</p>
+            </div>
+
+            <div class="glass-card float-3d timeline-item">
+                <span class="degree-year">2024</span>
+                <h3>12th Intermediate (CBSE)</h3>
+                <p class="institution">Baldwin Farm Area High School</p>
+            </div>
+
+            <div class="glass-card float-3d timeline-item">
+                <span class="degree-year">2022</span>
+                <h3>10th Matriculation (ICSE)</h3>
+                <p class="institution">Kerala Public School</p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Contact & Footer -->
+    <section id="contact" class="section">
+        <div class="glass-card float-3d contact-card">
+            <h2 class="section-title">Let's Connect</h2>
+            <p>I am actively seeking entry-level opportunities in Artificial Intelligence, Data Science, and Software Development.</p>
+            
+            <div class="contact-details">
+                <a href="tel:+917667179244" class="contact-item">
+                    <i class="fas fa-phone-alt"></i>
+                    <span>+91 7667179244</span>
+                </a>
+                <div class="contact-item">
+                    <i class="fas fa-globe"></i>
+                    <span>Languages: English, Hindi</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Shubham Kumar Mahato. Built with 3D WebGL Capabilities.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
